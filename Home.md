@@ -11,6 +11,7 @@ per impostare l'asse di simmetria selezionare il sottomodificatore mirror e ruot
 
 # MIGLIORAMENTO FORMA
 ### Per simulare la rotondità della parte superiore dell' oggetto selezionare l'edges superiore e spostarlo verso il basso fare la stessa cosa con l' ultimo edge della parte inferiore dell' oggetto inclinandolo verso il basso
+![](https://github.com/lucagiussani1/labmod17_ex2/blob/master/img/tutorial/4.PNG)
 
 # CREAZIONE DEI FORI
 ### Creare un cilindro con 8 lati cancellando tutte le facce tranne quella di fondo 
